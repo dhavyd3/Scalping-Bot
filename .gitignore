@@ -1,0 +1,15 @@
+# Secrets — never commit real account credentials
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# MQL5 build artifacts
+*.ex5
+
+# Logs / local data
+*.log
